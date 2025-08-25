@@ -1,0 +1,41 @@
+.Body-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    background-image: url('../../../public/image/ai.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  
+  .Body-subtitle {
+    color: #181a1b;
+    font-family: 'Roboto', sans-serif; 
+    font-size: clamp(2rem, 5vw, 4rem); 
+    margin: 0.5rem 0; 
+    margin-right: 250px; 
+    background-color: rgba(255, 255, 255, 0.8); 
+    padding: 10px; 
+    border-radius: 8px; 
+}
+  
+  
+  .body-desc {
+    color: rgb(7, 3, 3); 
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.5rem; 
+    margin: 0.5rem 0; 
+    align-self: flex-start; 
+    text-align: center; 
+    width: 100%; 
+    
+    padding: 20px; 
+    background-color: rgba(255, 255, 255, 0.8); 
+    border-radius: 8px; 
+  }
+  
+  
+  

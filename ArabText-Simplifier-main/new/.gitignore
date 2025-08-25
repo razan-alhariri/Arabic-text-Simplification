@@ -1,0 +1,25 @@
+# ==== Backend: Python ====
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/*.joblib
+backend/.env
+backend/*.ipynb
+backend/.ipynb_checkpoints/
+
+# ==== Frontend: React / Node.js ====
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# ==== VSCode ====
+.vscode/
+
+# ==== نظام التشغيل ====
+.DS_Store
+Thumbs.db
+
+AppData/
+*.tmp
+*.log
